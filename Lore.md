@@ -10,3 +10,8 @@ Les découvertes furent choquante, la NA-984 avait la faculté de produire une d
 
 ## 2028
 Il furent trop tard, une solution n'avait pas encore été trouvé alors que que le NA-984 se mis soudainement à produire cette toxine, comme si elles étaient toutes liée, telle une _hive mind_. Les hommes et les femmes tombèrent un a un, ne laissant que le peux de non-infecté en vie.
+
+## 2028-2048
+La nature repris s'est droits tranquillement, recouvrant les rues de verts et faisant tomber les plus haut grattes-ciel.
+
+## 2048 (Le début des événement de The Last Glow)
