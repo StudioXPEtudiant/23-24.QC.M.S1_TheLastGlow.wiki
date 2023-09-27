@@ -1,4 +1,4 @@
-# Welcome
-Welcome to the The Last Glow wiki, 
+# Bienvenue
+Bienvenue sur le wiki The Last Glow
 
-## Where to start?
+## Par où commencer?
