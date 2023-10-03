@@ -9,7 +9,7 @@ Il ne s'est passé qu'un ans avant que la NA-984 ne se soit propagé dans tout l
 Les découvertes furent choquante, la NA-984 avait la faculté de produire une dose mortel de [toxine botulique](https://fr.wikipedia.org/wiki/Toxine_botulique), une toxine crue comme n'étant sécrété que par la [Clostridium botulinum](https://fr.wikipedia.org/wiki/Clostridium_botulinum). Mais étrangement, la NA-984 ne l'avait jamais produite au par avant, pas même en cas d'auto défense, Les chercheurs ce mirent d'urgence à la tâche, il fallait trouver un vaccin ou un antidote a la toxine botulique rapidement.
 
 ## 2028
-Il furent trop tard, une solution n'avait pas encore été trouvé alors que que le NA-984 se mis soudainement à produire cette toxine, comme si elles étaient toutes liée, telle une _hive mind_. Les hommes et les femmes tombèrent un a un, ne laissant que le peux de non-infecté en vie.
+Il fut trop tard, une solution n'avait pas encore été trouvé alors que que le NA-984 se mis soudainement à produire cette toxine, comme si elles étaient toutes liée, telle une _hive mind_. Les hommes et les femmes tombèrent un a un, ne laissant que le peux de non-infecté en vie.
 
 ## 2028-2048
 La nature repris s'est droits tranquillement, recouvrant les rues de verts et faisant tomber les plus haut grattes-ciel.
