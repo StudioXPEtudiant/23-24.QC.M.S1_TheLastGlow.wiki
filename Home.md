@@ -2,5 +2,5 @@
 Bienvenue sur le wiki The Last Glow
 
 ## Par où commencer?
-* [Lore](Lore)
+* [Timeline](Timeline)
 * [Player Journey](Player-Journey)
