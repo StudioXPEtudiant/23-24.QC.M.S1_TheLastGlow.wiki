@@ -1,6 +1,6 @@
 # Ennemies Basics 
 ## Araignée corpulente
-Elles ont été mutée pour atteindre une hauteur de genoux, la toxine secrété par ses mandibule est mortelle, contenant sans doute une haute dose de [toxine botulique](https://fr.wikipedia.org/wiki/Toxine_botulique).
+Elles ont été mutée pour atteindre une hauteur de genoux, la toxine secrété par ses mandibule est mortelle en grande quantité, contenant sans doute une dose importante de [toxine botulique](https://fr.wikipedia.org/wiki/Toxine_botulique).
 ### Attaques
 ### Drop
 # Ennemies Moyen
