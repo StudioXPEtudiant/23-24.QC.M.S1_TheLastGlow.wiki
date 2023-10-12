@@ -11,7 +11,5 @@ Petit, rapide et agile, ils sont d'une agressivité surprenante et peuvent être
 ### Attaques 
 Cette aberrants est d'un intellect surprenant, sans doute du à son corps frêle, il préféré dupé et donner un sentiment de sécurité à sa proie avant de l'attaquer par surprise, infligeant des blessures importante du à ses griffes acéré. 
 ### Drop
-Ses griffes, bien que petites, sont idéal dans la fabrications de flèches grâce à son tranchant. 
-## Hibou mutant (nom temporaire)
 ### Attaques 
 ### Drop
