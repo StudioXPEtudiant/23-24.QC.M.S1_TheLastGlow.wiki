@@ -7,9 +7,11 @@ Cette aberrant fonce vers sa cible dans le seule but d'injecter son venin, n’i
 Ses mandibules peuvent être récupéré pour en extraire le venin.
 # Ennemies Moyen
 ## Rat mutant (nom temporaire)
-Petit, rapide et agile, ils sont d'une agressivité surprenante et peuvent être facilement confondu pour un rat "normal", jusqu’à ce qu'ils fonce droit vers leur proie sur deux pattes, mais souvenez-vous qu'aucun animal n'est "normal".
+Petit, rapide et agile, ils sont d'une agressivité surprenante et peuvent être facilement confondu pour un rat "normal", jusqu'à ce qu'ils fonce droit vers leur proie sur deux pattes, mais souvenez-vous qu'aucun animal n'est "normal".
 ### Attaques 
+Cette aberrants est d'un intellect surprenant, sans doute du à son corps frêle, il préféré dupé et donner un sentiment de sécurité à sa proie avant de l'attaquer par surprise, infligeant des blessures importante du à ses griffes acéré. 
 ### Drop
-## hibou mutant (nom temporaire)
+Ses griffes, bien que petites, sont idéal dans la fabrications de flèches grâce à son tranchant. 
+## Hibou mutant (nom temporaire)
 ### Attaques 
 ### Drop
